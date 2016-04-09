@@ -1,1 +1,1 @@
-[AOSN Workshop](http://aosn.github.io/)
+[Alice on Sunday Nights Workshop](http://aosn.github.io/)
