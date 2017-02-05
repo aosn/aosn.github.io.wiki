@@ -1,6 +1,6 @@
 AOSN 読書会の開催情報については、ウェブサイトをご覧ください:
 
-http://aosn.github.io/
+https://aosn.github.io/
 
 ここでは、読書会の運営に関する情報を共有・交換します。
 
